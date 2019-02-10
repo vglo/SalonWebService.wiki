@@ -22,32 +22,24 @@
   - Database is developed in MySQL.
 
 
-[1. Web Service Layer](#webServiceLayer)
-> [Component Overview](#componentOverview)
-> [User Module Component Overview](#UserModuleComponentOverview)
-> [Security Component Overview](#securityComponentOverview)
-> [Service Management Component Overview](#serviceManagementComponentOverview)
-
 ---
 
-<p id="webServiceLayer"></p>
+
 ### 1. Web Service Layer
 
-<p id="componentOverview"></p>
+
 #### Component Overview
 ![](images/WebService&#32;Component&#32;Diagram.jpg)
 
-<p id="UserModuleComponentOverview"></p>
+
 #### User Module Component Overview
 ![](images/WebService&#32;Component&#32;Diagram&#32;User&#32;Modules.jpg)
 
 
-<p id="securityComponentOverview"></p>
 #### Security Component Overview
 ![](images/WebService&#32;Component&#32;Diagram&#32;Security.jpg)
 
 
-<p id="serviceManagementComponentOverview"></p>
 #### Service Management Component Overview
 ![](images/WebService&#32;Component&#32;Diagram&#32;Service&#32;Manager.jpg)
 
