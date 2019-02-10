@@ -88,8 +88,10 @@ This is optional argument, can be used to keep log of request timestamp.
 **Example**
 This is a demo and not actual service response.
 >Request URL: https://server/api/login
-Request Method: POST
-Request Parameters: username = "username"&password="pass"
+
+>Request Method: POST
+
+>Request Parameters: username = "username"&password="pass"
 
 **SUCCESS**
 Http Status: 200 OK
