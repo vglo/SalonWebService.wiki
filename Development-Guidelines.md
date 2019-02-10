@@ -94,7 +94,9 @@ This is a demo and not actual service response.
 >Request Parameters: username = "username"&password="pass"
 
 **SUCCESS**
+
 Http Status: 200 OK
+
 Response:
 ```Javascript
 {
@@ -111,7 +113,9 @@ Response:
 ```
 
 **FAILURE**
+
 Http Status: 403 Forbidden
+
 Response:
 ```Javascript
 {
