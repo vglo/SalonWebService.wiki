@@ -43,3 +43,9 @@
 #### Service Management Component Overview
 ![](images/WebService&#32;Component&#32;Diagram&#32;Service&#32;Manager.jpg)
 
+
+
+### 2. Database Schema
+This is the initial schema for billing module support. [Download](assets/v0.1.sql) script.
+
+![v0.1](images/v0.1.png)
