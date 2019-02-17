@@ -65,3 +65,11 @@ This is the initial schema for billing module support.
 
 **Current Schema: v0.2**
 ![v0.2](images/v0.2.png)
+
+
+
+### 3. Sequence Diagrams
+
+**Create Bill**
+
+![bill-seq](images/CreateBill-Seq.jpg)
