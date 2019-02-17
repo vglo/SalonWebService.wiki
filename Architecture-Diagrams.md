@@ -46,6 +46,22 @@
 
 
 ### 2. Database Schema
-This is the initial schema for billing module support. [Download](assets/v0.1.sql) script. [Download](assets/v0.1.mwb) model.
+This is the initial schema for billing module support. 
 
+
+**v0.1**
+[Download](assets/v0.1.sql) ver 0.1 script. 
 ![v0.1](images/v0.1.png)
+
+
+**v0.2**
+[Download](assets/v0.2.sql) ver 0.2 script.
+
+[Download](assets/v0.2.mwb) ver 0.2 Model.
+
+
+**Latest**
+[Download](assets/v0.1-v0.2-update-script) database version update script. Updates v0.1 to v0.2.
+
+**Current Schema: v0.2**
+![v0.2](images/v0.2.png)
