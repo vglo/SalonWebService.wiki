@@ -90,6 +90,7 @@ This is the initial schema for billing module support.
 [Download](assets/v0.3.1-v0.4-update-script.sql) database version update script. This script updates version v0.3.1 to v0.4. In this version, previous mapping betweem BillHasService and SalonSerivce has been removed. New Table Staffinfo_has_Role has been added for staff and role many-to-many mapping.
 
 **Upgrade to v0.4.1**
+
 [Download](assets/v0.4-v0.4.1-update-script.sql) upgrade script for v0.4 to v0.4.1
 
 [Download](assets/v0.4.1.mwb) ver 0.4.1. Model
@@ -98,8 +99,20 @@ This is the initial schema for billing module support.
 
 
 
-**Current Schema: v0.4.1**
-![v0.2](images/v0.4.1.png) 
+**Updgrade to v0.4.2**
+
+[Download](assets/v0.4.1-v0.4.2-update-script.sql) upgrade script for v0.4.1 to v0.4.2
+
+[Download](assets/v0.4.2.mwb) ver 0.4.2. Model
+
+[Download](assets/v0.4.2.sql) ver 0.4.2 Script
+
+
+
+
+**Current Schema: v0.4.2**
+
+![v0.2](images/v0.4.2.png) 
 
 
 
